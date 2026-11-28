@@ -31,8 +31,8 @@ Computer Science Engineer who builds end-to-end web applications, from REST APIs
     <td align="center">
       <br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,c,js,html,css,django,flask,postgres,tensorflow,opencv,git,github,postman&perline=7&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,c,js,html,css,django,flask,postgres,tensorflow,opencv,git,github,postman&perline=7&theme=light" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=light" />
         <img alt="Python, C, JavaScript, HTML, CSS, Django, Flask, PostgreSQL, TensorFlow, OpenCV, Git, GitHub, Postman" src="https://skillicons.dev/icons?i=py,c,js,html,css,django,flask,postgres,tensorflow,opencv,git,github,postman&perline=7" />
       </picture>
       <br/><br/>
