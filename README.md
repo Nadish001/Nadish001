@@ -50,7 +50,7 @@ Computer Science Engineer who builds end-to-end web applications, from REST APIs
 | :--- | :--- | :--- |
 | **Unified Deepfake Detection System** | Team lead. Multimodal CNN and Vision Transformer pipeline that analyses audio and video and classifies media as real or fake through a Flask app. | Python, Flask, TensorFlow, Keras, OpenCV, Librosa |
 | **Stress Detection for IT Employees** | Team lead. Real-time stress detection from facial expressions in images and video, with a live prediction interface. | Python, Flask, CNN, HTML, CSS |
-| **Library Manager** | Django application with authentication and profiles to browse, borrow, and return books. | Django, SQL |
+| **Library Manager** | Django application with authentication and profiles to browse, borrow, and return books. | Python, Django, Django ORM, Django Authentication, SQLite, HTML, CSS, Git |
 
 ---
 
