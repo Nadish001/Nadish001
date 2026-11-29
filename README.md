@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:2F81F7&height=170&section=header&text=Nadish%20K&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer&descSize=18&descAlignY=60" alt="Nadish K" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=560&height=36&lines=Python+%26+Django+Developer;Full-Stack+Development;AI+%26+ML+Engineering" alt="Role animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&pause=1500&color=2F81F7&center=true&vCenter=true&width=560&height=36&lines=Software+Engineer;Python+%26+Django+Developer;Full-Stack+Development;AI+%26+ML+Engineering" alt="Role animation" />
 
 <p>
   <a href="https://www.linkedin.com/in/nadishk0077">LinkedIn</a> &nbsp;&bull;&nbsp;
