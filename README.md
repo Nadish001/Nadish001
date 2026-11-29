@@ -31,12 +31,12 @@ Computer Science Engineer who builds end-to-end web applications, from REST APIs
     <td align="center">
       <br/>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=light" />
-        <img alt="Python, C, JavaScript, HTML, CSS, Django, Flask, PostgreSQL, TensorFlow, OpenCV, Git, GitHub, Postman" src="https://skillicons.dev/icons?i=py,c,js,html,css,django,flask,postgres,tensorflow,opencv,git,github,postman&perline=7" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Csqlite%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Cjs%2Chtml%2Ccss%2Cdjango%2Cflask%2Cpostgres%2Csqlite%2Ctensorflow%2Copencv%2Cgit%2Cgithub%2Cpostman&perline=7&theme=light" />
+        <img alt="Python, C, JavaScript, HTML, CSS, Django, Flask, PostgreSQL, SQLite, TensorFlow, OpenCV, Git, GitHub, Postman" src="https://skillicons.dev/icons?i=py,c,js,html,css,django,flask,postgres,sqlite,tensorflow,opencv,git,github,postman&perline=7" />
       </picture>
       <br/><br/>
-      <sub>Python &bull; C &bull; SQL &bull; JavaScript &bull; HTML &bull; CSS &bull; REST APIs &bull; Django &bull; Flask &bull; PostgreSQL &bull; TensorFlow &bull; Keras &bull; OpenCV &bull; Librosa &bull; Git &bull; GitHub &bull; Postman</sub>
+      <sub>Python &bull; C &bull; SQL &bull; JavaScript &bull; HTML &bull; CSS &bull; REST APIs &bull; Django &bull; Flask &bull; PostgreSQL &bull; SQLite &bull; TensorFlow &bull; Keras &bull; OpenCV &bull; Librosa &bull; Git &bull; GitHub &bull; Postman</sub>
       <br/><br/>
     </td>
   </tr>
